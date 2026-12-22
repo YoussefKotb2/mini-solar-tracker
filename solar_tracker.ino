@@ -22,8 +22,8 @@ int ldrrt = A3;  // Bottom Right LDR
 int ldrld = A1;  // Top Left     LDR
 int ldrrd = A2;  // Top Right    LDR
 
-const int darkThreshold = 80;   // خليه 0 لو عايز تلغي وضع الليل وقت الاختبار
-const int parkHori = 180;       // نفس وضع البداية
+const int darkThreshold = 80;   
+const int parkHori = 180;     
 const int parkVert = 45;
 
 byte findLcdAddress() {
